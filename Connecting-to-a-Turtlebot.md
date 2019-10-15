@@ -4,4 +4,4 @@
 
 3. Run `ifconfig` on host computer to find your IP address (or `ipconfig` if running from a Windows terminal). 
 
-4. On the host computer, run `export ROS_HOSTNAME=<i>HOST_PC_IP</i>`.
+4. On the host computer, run `export ROS_HOSTNAME=<HOST_PC_IP>`, substituting with the IP address found in step 3.
