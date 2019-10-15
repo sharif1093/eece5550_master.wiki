@@ -8,4 +8,9 @@
 
 5. Run `export ROS_MASTER_URI=http://<TURTLEBOT_IP>:11311`, substituting with the IP of your Turtlebot. Each Turtlebot's IP will be their name followed by ".neu.edu". So, the IP for a Turtlebot named Squirt, the IP will be `squirt.neu.edu`.
 
-6. 
+6. In the second terminal, ssh into the turtlebot by running `ssh turtlebot@<TURTLEBOT_IP>`. 
+
+7. Once inside the Turtlebot, run the following two commands: `export ROS_MASTER_URI=http://localhost:11311`
+`export ROS_HOSTNAME=<TURTLEBOT_IP>`.
+
+8. To make sure there's a connection, run `roslaunch turtlebot_bringup minimal.launch` on the Turtlebot terminal. The Turtlebot should beep signifying the startup. Then run `rostopic list` on the host terminal. A list of rostopics should appear. If not, the devices are not properly connected, most commonly if they are not on the same network or if the Turtlebot's IP was incorrect. 
